@@ -1,0 +1,24 @@
+name: Request a change
+description: Suggest an improvement or report a bug in Command and Fight.
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you submitting?
+      options:
+        - Feature request
+        - Bug report
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you like the team to change?
+      description: For a bug, describe what happened and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Game mode, steps, or screenshots
+      description: Include any details that would help the team understand or reproduce the problem.
